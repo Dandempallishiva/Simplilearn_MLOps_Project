@@ -8,3 +8,6 @@ xgboost
 mlflow
 joblib
 pytest
+fastapi
+uvicorn
+evidently
