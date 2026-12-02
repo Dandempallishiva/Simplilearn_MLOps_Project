@@ -1,9 +1,10 @@
-pandas 
+pandas
 numpy
-matplotlib 
+matplotlib
 seaborn
 scikit-learn
 dvc
 xgboost
-mlflowjoblib
+mlflow
+joblib
 pytest
