@@ -1,0 +1,37 @@
+{
+    "PassengerId": {
+        "lower_limit": -444.0,
+        "upper_limit": 1336.0,
+        "outlier_count": 0
+    },
+    "Survived": {
+        "lower_limit": -1.5,
+        "upper_limit": 2.5,
+        "outlier_count": 0
+    },
+    "Pclass": {
+        "lower_limit": 0.5,
+        "upper_limit": 4.5,
+        "outlier_count": 0
+    },
+    "Age": {
+        "lower_limit": -6.6875,
+        "upper_limit": 64.8125,
+        "outlier_count": 11
+    },
+    "SibSp": {
+        "lower_limit": -1.5,
+        "upper_limit": 2.5,
+        "outlier_count": 46
+    },
+    "Parch": {
+        "lower_limit": 0.0,
+        "upper_limit": 0.0,
+        "outlier_count": 213
+    },
+    "Fare": {
+        "lower_limit": -26.724,
+        "upper_limit": 65.6344,
+        "outlier_count": 116
+    }
+}

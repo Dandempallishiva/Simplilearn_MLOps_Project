@@ -1,0 +1,58 @@
+{
+    "project": "Titanic Survival Prediction",
+    "original_dataset": {
+        "rows": 891,
+        "columns": 12
+    },
+    "duplicates_removed": 0,
+    "feature_engineering": [
+        "Title",
+        "FamilySize",
+        "IsAlone"
+    ],
+    "removed_columns": [
+        "PassengerId",
+        "Name",
+        "Ticket",
+        "Cabin"
+    ],
+    "final_features": [
+        "Pclass",
+        "Sex",
+        "Age",
+        "SibSp",
+        "Parch",
+        "Fare",
+        "Embarked",
+        "Title",
+        "FamilySize",
+        "IsAlone"
+    ],
+    "target_column": "Survived",
+    "train_test_split": {
+        "test_size": 0.2,
+        "random_state": 42,
+        "stratified": true
+    },
+    "training_data": {
+        "rows": 712,
+        "columns": 10,
+        "target_distribution": {
+            "0": 439,
+            "1": 273
+        }
+    },
+    "testing_data": {
+        "rows": 179,
+        "columns": 10,
+        "target_distribution": {
+            "0": 110,
+            "1": 69
+        }
+    },
+    "missing_values_remaining": {
+        "Age": 177,
+        "Embarked": 2
+    },
+    "note": "Missing-value imputation and categorical encoding will be performed inside the training pipeline to prevent data leakage."
+}

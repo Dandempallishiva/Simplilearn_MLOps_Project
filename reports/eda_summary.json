@@ -1,0 +1,12 @@
+{
+    "dataset": "Titanic",
+    "rows": 891,
+    "columns": 12,
+    "missing_values": 866,
+    "duplicate_rows": 0,
+    "target_column": "Survived",
+    "survival_distribution": {
+        "0": 549,
+        "1": 342
+    }
+}

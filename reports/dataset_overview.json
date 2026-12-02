@@ -1,0 +1,32 @@
+{
+    "number_of_rows": 891,
+    "number_of_columns": 12,
+    "column_names": [
+        "PassengerId",
+        "Survived",
+        "Pclass",
+        "Name",
+        "Sex",
+        "Age",
+        "SibSp",
+        "Parch",
+        "Ticket",
+        "Fare",
+        "Cabin",
+        "Embarked"
+    ],
+    "data_types": {
+        "PassengerId": "int64",
+        "Survived": "int64",
+        "Pclass": "int64",
+        "Name": "str",
+        "Sex": "str",
+        "Age": "float64",
+        "SibSp": "int64",
+        "Parch": "int64",
+        "Ticket": "str",
+        "Fare": "float64",
+        "Cabin": "str",
+        "Embarked": "str"
+    }
+}
