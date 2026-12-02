@@ -1,0 +1,5 @@
+outs:
+- md5: bb710e2db0c64743a82e359e558228ce
+  size: 748
+  hash: md5
+  path: model_metadata.json
