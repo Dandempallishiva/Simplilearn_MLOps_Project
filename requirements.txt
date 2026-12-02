@@ -6,3 +6,4 @@ scikit-learn
 dvc
 xgboost
 mlflowjoblib
+pytest
