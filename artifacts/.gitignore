@@ -1,5 +1,2 @@
 /best_model.joblib
 /model_metadata.json
-# MLflow tracking database
-mlflow.db
-mlruns/
